@@ -1,0 +1,140 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+body {
+    background-color: #050812;
+    color: #e0e6ff;
+    font-family: 'Orbitron', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 3.2em;
+    letter-spacing: 6px;
+    color: #ff2b2b;
+    text-shadow: 0 0 12px rgba(255, 43, 43, 0.9);
+}
+
+.hero-text p {
+    margin-top: 8px;
+    font-size: 1.1em;
+    letter-spacing: 3px;
+    color: #ff8a8a;
+}
+
+/* MENÚ */
+.menu {
+    display: flex;
+    justify-content: center;
+    background: #0c1024;
+    border-bottom: 1px solid #1a2040;
+}
+
+.menu button {
+    background: none;
+    border: none;
+    color: #8fcfff;
+    padding: 16px 32px;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.menu button:hover {
+    background: #151b3a;
+    color: #ffffff;
+}
+
+/* CONTENIDO */
+.contenido {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.contenido h2 {
+    color: #8fcfff;
+    margin-bottom: 15px;
+}
+
+.oculto {
+    display: none;
+}
+
+/* BIO */
+.bio-img {
+    display: block;
+    max-width: 280px;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+.frase {
+    margin: 20px 0;
+    padding-left: 18px;
+    border-left: 3px solid #ff2b2b;
+    font-style: italic;
+    color: #d0d8ff;
+}
+
+/* GALERÍA */
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.grid-galeria img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.grid-galeria img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 18px rgba(143, 207, 255, 0.7);
+}
+
+.tip {
+    margin-top: 15px;
+    font-size: 0.85em;
+    opacity: 0.75;
+}
+
+/* EVANGELION */
+.eva-img {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+}

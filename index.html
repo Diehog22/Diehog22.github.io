@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Rei Ayanami</title>
+
+    <!-- FUENTE EVANGELION -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <img src="reiencabezado.jpg" alt="Rei Ayanami" class="hero-img">
+
+    <div class="hero-text">
+        <h1>REI AYANAMI</h1>
+        <p>Neon Genesis Evangelion</p>
+    </div>
+</header>
+
+<nav class="menu">
+    <button onclick="mostrar('bio')">Biografía</button>
+    <button onclick="mostrar('galeria')">Galería</button>
+    <button onclick="mostrar('eva')">Evangelion</button>
+</nav>
+
+<section id="bio" class="contenido">
+    <h2>Biografía</h2>
+
+    <p>
+        Rei Ayanami es la Primera Niña, piloto del EVA-00.
+        Misteriosa, silenciosa y profundamente ligada al
+        Proyecto de Instrumentalización.
+    </p>
+
+    <blockquote class="frase">
+        “La realidad está en alguna parte, ¿sabes?
+        Los sueños están dentro de la realidad.
+        Y la verdad está dentro de tu corazón.
+        Porque es el corazón humano el que crea tu apariencia. Y nuevos pensamientos cambiarán el corazón de la gente.”
+    </blockquote>
+
+    <img src="reilastimada.jpg" class="bio-img">
+</section>
+
+<section id="galeria" class="contenido oculto">
+    <h2>Galería</h2>
+
+    <div class="grid-galeria">
+        <img src="rei1.png" onclick="descargarImagen(this)">
+        <img src="rei2.jpg" onclick="descargarImagen(this)">
+        <img src="reiayanami.gif" onclick="descargarImagen(this)">
+        <img src="17524.jpg" onclick="descargarImagen(this)">
+        <img src="17544.jpg" onclick="descargarImagen(this)">
+        <img src="17767.jpg" onclick="descargarImagen(this)">
+        <img src="17720.jpg" onclick="descargarImagen(this)">
+        <img src="17630.jpg" onclick="descargarImagen(this)">
+    </div>
+
+    <p class="tip">Haz clic en una imagen para descargarla</p>
+</section>
+
+<section id="eva" class="contenido oculto">
+    <h2>Evangelion</h2>
+
+    <img src="threechildren.jpg" class="eva-img">
+
+    <p>
+        Neon Genesis Evangelion trata sobre adolescentes que pilotan
+        Evangelions para defender a la humanidad de los Ángeles.
+        Más allá de la acción, explora la soledad, la identidad
+        y el trauma psicológico.
+        La obra original y el núcleo de todo Evangelion dura 26 capitulos tiene dos OVAS complementarias.
+        Empieza como una serie de mechas y termina siendo una exploración psicológica brutal 
+    </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
